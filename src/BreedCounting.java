@@ -2,7 +2,6 @@ import java.io.*;
 import java.util.Scanner;
 public class BreedCounting {
     public static void main(String[] args) throws IOException {
-//    Scanner scanner = new Scanner(System.in);
       Scanner scanner = new Scanner(new File("bcount.in"));
       PrintWriter out = new PrintWriter( new FileWriter("bcount.out"));
         int n = scanner.nextInt();
