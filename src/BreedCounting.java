@@ -14,7 +14,7 @@ public class BreedCounting {
         int g = 0;
         int j = 0;
 
-        for(int i = 0; i < n; ++i) {
+        for (int i = 0; i < n; ++i) {
             breedIds[i] = Integer.parseInt(br.readLine());
             if (breedIds[i] == 1) {
                 ++h;
@@ -23,13 +23,12 @@ public class BreedCounting {
             } else {
                 ++j;
             }
-
             prefix[i][0] = h;
             prefix[i][1] = g;
             prefix[i][2] = j;
         }
 
-        for(int i = 0; i < q; ++i) {
+        for (int i = 0; i < q; ++i) {
             StringTokenizer stQuery = new StringTokenizer(br.readLine());
             int a = Integer.parseInt(stQuery.nextToken()) - 1;
             int b = Integer.parseInt(stQuery.nextToken()) - 1;
