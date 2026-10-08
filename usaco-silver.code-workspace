@@ -1,0 +1,30 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "java.project.sourcePaths": ["src"],
+    "java.compile.nullAnalysis.mode": "disabled",
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "files.defaultLanguage": "java",
+    "editor.formatOnSave": false,
+    "editor.inlineSuggest.edits.allowCodeShifting": "never",
+    "editor.inlineSuggest.enabled": false
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "type": "java",
+        "name": "Run Solution",
+        "request": "launch",
+        "mainClass": "Solution",
+        "projectName": "",
+        "console": "integratedTerminal"
+      }
+    ]
+  }
+}
